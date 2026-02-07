@@ -1,0 +1,34 @@
+.bg-pink {
+  background-color: #712c4c;
+  background-image: url("../img/fondo.gif");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #f1f1f1;
+  font-weight: bold;
+}
+.card {
+  border-radius: 15px;
+  background-color: #fff0f6;
+}
+
+.card-title {
+  color: #c2185b;
+}
+
+.img-game {
+  height: 220px;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 10px;
+}
+
+.btn {
+  background-color: lightpink !important;
+  color: #712c4c !important;
+  border: none;
+}
